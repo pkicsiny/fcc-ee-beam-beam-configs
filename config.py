@@ -10,6 +10,7 @@ skekb_ler = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":         4,  # 4 [GeV]
             "p0c":       4e9,  # 4e9 [eV], reference kin. energy
    "beam_current":   0.71e-3,  # 0.71 [mA]
@@ -46,6 +47,7 @@ skekb_ler_60_bx = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":         4,  # 4 [GeV]
             "p0c":       4e9,  # 4e9 [eV], reference kin. energy
    "beam_current":   0.71e-3,  # 0.71 [mA]
@@ -82,6 +84,7 @@ skekb_ler_40_bx = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":         4,  # 4 [GeV]
             "p0c":       4e9,  # 4e9 [eV], reference kin. energy
    "beam_current":   0.71e-3,  # 0.71 [mA]
@@ -118,6 +121,7 @@ skekb_her = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":   7.00729,  # 7.00729 [GeV]
             "p0c": 7.00729e9,  # 7.00729e9 [eV], reference kin. energy
    "beam_current":   0.57e-3,  # 0.57 [mA]
@@ -154,6 +158,7 @@ skekb_her_40_bx = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":   7.00729,  # 7.00729 [GeV]
             "p0c": 7.00729e9,  # 7.00729e9 [eV], reference kin. energy
    "beam_current":   0.57e-3,  # 0.57 [mA]
@@ -190,6 +195,7 @@ skekb_her_20_bx = {
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
+          "alpha":         0,  # 0 [rad]
          "energy":   7.00729,  # 7.00729 [GeV]
             "p0c": 7.00729e9,  # 7.00729e9 [eV], reference kin. energy
    "beam_current":   0.57e-3,  # 0.57 [mA]
