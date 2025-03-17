@@ -6,6 +6,7 @@ import numpy as np
 skekb_ler = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":         1,  # [e], positron beam
+           "q_b2":        -1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
@@ -41,6 +42,7 @@ skekb_ler["U_SR"]        = skekb_ler[      "n_ip"] * skekb_ler["energy"] * skekb
 skekb_ler_60_bx = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":         1,  # [e], positron beam
+           "q_b2":        -1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
@@ -76,6 +78,7 @@ skekb_ler_60_bx["U_SR"]        = skekb_ler_60_bx[      "n_ip"] * skekb_ler_60_bx
 skekb_ler_40_bx = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":         1,  # [e], positron beam
+           "q_b2":        -1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
@@ -111,6 +114,7 @@ skekb_ler_40_bx["U_SR"]        = skekb_ler_40_bx[      "n_ip"] * skekb_ler_40_bx
 skekb_her = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":        -1,  # [e], electron beam
+           "q_b2":         1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
@@ -146,6 +150,7 @@ skekb_her["U_SR"]        = skekb_her[ "n_ip"] * skekb_her["energy"] * skekb_her[
 skekb_her_40_bx = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":        -1,  # [e], electron beam
+           "q_b2":         1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
@@ -181,6 +186,7 @@ skekb_her_40_bx["U_SR"]        = skekb_her_40_bx[      "n_ip"] * skekb_her_40_bx
 skekb_her_20_bx = {
   "circumference":  3016.315,  # 3016.315 [m]
            "q_b1":        -1,  # [e], electron beam
+           "q_b2":         1,
            "n_ip":         1,  # 1 [1], number of IPs
           "mass0":   0.511e6,  # 0.511e6 [eV], particle rest mass
             "phi":    0.0415,  # 0.0415 [rad]
