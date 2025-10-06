@@ -1,3 +1,6 @@
+formerly:
+https://gitlab.cern.ch/pkicsiny/input_files.git
+
 config.py
 Contains the machine parameters with various parameter sets in python dictionaries.
 
